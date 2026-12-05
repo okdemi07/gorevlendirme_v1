@@ -1,0 +1,21 @@
+ÖĞRETMEN GÖREVLENDİRME — HTTPS YAYIMLAMA VE iPHONE KURULUMU
+
+Bu paket, GÖREVLENDİRME-v1.html dosyasının HTTPS destekleyen bir web sunucusunda (GitHub Pages, Netlify, kendi hostinginiz vb.) yayımlanması ve iPhone'da Ana Ekrana Ekle ile uygulama gibi kullanılabilmesi için hazırlanmış tam sürümüdür.
+
+PAKET İÇERİĞİ (TÜMÜNÜ AYNI KÖK KLASÖRE YÜKLEYİN):
+1. index.html            (Ana uygulama — Okul Bilgileri, PDF İndirme, Bulut Senkron ve JSON Yedek dahil)
+2. manifest.webmanifest  (PWA uygulama kimliği ve tam ekran ayarları)
+3. service-worker.js     (Çevrimdışı kabuk önbelleği)
+4. icon-180.png          (iPhone Ana Ekran simgesi)
+5. icon-192.png          (PWA simgesi)
+6. icon-512.png          (Yüksek çözünürlüklü PWA simgesi)
+
+GITHUB PAGES İLE YAYIMLAMA:
+1. GitHub deponuzun ana dizinine (root) yukarıdaki 6 dosyanın tamamını yükleyin (önceki dosyaların üzerine yazın).
+2. Settings -> Pages bölümünden yayının aktif olduğundan emin olun.
+3. https://<kullanici-adi>.github.io/<depo-adi>/ adresini iPhone'da Safari ile açın.
+4. Paylaş -> Ana Ekrana Ekle -> Ekle adımlarını izleyin.
+
+NOTLAR:
+- Güncelleme sonrası eski önbelleğin temizlenmesi için service-worker.js sürümü v2 olarak ayarlanmıştır.
+- Excel içe/dışa aktarma, PDF fontları, bulut senkronizasyonu (Firebase/Supabase) ve Google Fonts internet bağlantısı gerektirir.
